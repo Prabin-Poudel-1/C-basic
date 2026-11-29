@@ -1,0 +1,3 @@
+#include <iostream>
+#include <vector>
+int main(){int n;std::cout<<"Vertices (0-100): ";if(!(std::cin>>n)||n<0||n>100){std::cout<<"Invalid vertex count.\n";return 1;}std::vector<std::vector<int>> graph(static_cast<std::size_t>(n));int m;std::cout<<"Edges (0-10000): ";if(!(std::cin>>m)||m<0||m>10000||(n==0&&m>0)){std::cout<<"Invalid edge count.\n";return 1;}std::cout<<"Enter undirected edge pairs:\n";for(int i=0;i<m;i++){int a,b;if(!(std::cin>>a>>b)||a<0||a>=n||b<0||b>=n){std::cout<<"Invalid endpoint.\n";return 1;}graph[a].push_back(b);graph[b].push_back(a);}std::cout<<"Adjacency list:\n";for(int v=0;v<n;v++){std::cout<<v<<":";for(int next:graph[v])std::cout<<' '<<next;std::cout<<'\n';}}

@@ -2234,3 +2234,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic 30-graphs/adjacency_matrix.cpp -o build/a
 ./build/adjacency_matrix
 ```
 Enter vertex and edge counts, then endpoint pairs. Vertices are numbered from 0.
+
+### Adjacency list
+[adjacency_list.cpp](30-graphs/adjacency_list.cpp) stores each vertex's neighbors in a vector for an undirected graph.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 30-graphs/adjacency_list.cpp -o build/adjacency_list
+./build/adjacency_list
+```
+Enter vertex and edge counts, then endpoint pairs. Vertices are numbered from 0.
