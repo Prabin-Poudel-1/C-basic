@@ -2226,3 +2226,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic 30-graphs/graph_representation.cpp -o bui
 ./build/graph_representation
 ```
 Enter a vertex count from 0 to 100, an edge count from 0 to 10000, then one pair of vertex numbers per edge. Vertices are numbered from 0; a graph with no vertices must have no edges.
+
+### Adjacency matrix
+[adjacency_matrix.cpp](30-graphs/adjacency_matrix.cpp) stores an undirected graph in a square matrix; a 1 marks an edge and a 0 means no edge.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 30-graphs/adjacency_matrix.cpp -o build/adjacency_matrix
+./build/adjacency_matrix
+```
+Enter vertex and edge counts, then endpoint pairs. Vertices are numbered from 0.
