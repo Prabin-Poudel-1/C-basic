@@ -2242,3 +2242,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic 30-graphs/adjacency_list.cpp -o build/adj
 ./build/adjacency_list
 ```
 Enter vertex and edge counts, then endpoint pairs. Vertices are numbered from 0.
+
+### Breadth-first search
+[breadth_first_search.cpp](30-graphs/breadth_first_search.cpp) explores an undirected graph level by level from a chosen start vertex using a queue. Unreachable vertices are omitted.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 30-graphs/breadth_first_search.cpp -o build/breadth_first_search
+./build/breadth_first_search
+```
+Enter vertex/edge counts, edge pairs, then a valid start vertex. Vertices are numbered from 0.

@@ -1,0 +1,4 @@
+#include <iostream>
+#include <queue>
+#include <vector>
+int main(){int n;std::cout<<"Vertices (1-100): ";if(!(std::cin>>n)||n<1||n>100){std::cout<<"Vertex count must be between 1 and 100.\n";return 1;}std::vector<std::vector<int>> g(static_cast<std::size_t>(n));int m;std::cout<<"Edges (0-10000): ";if(!(std::cin>>m)||m<0||m>10000){std::cout<<"Invalid edge count.\n";return 1;}std::cout<<"Enter undirected edge pairs:\n";for(int i=0;i<m;i++){int a,b;if(!(std::cin>>a>>b)||a<0||a>=n||b<0||b>=n){std::cout<<"Invalid endpoint.\n";return 1;}g[a].push_back(b);g[b].push_back(a);}int start;std::cout<<"Start vertex: ";if(!(std::cin>>start)||start<0||start>=n){std::cout<<"Invalid start vertex.\n";return 1;}std::vector<bool> seen(static_cast<std::size_t>(n),false);std::queue<int> q;q.push(start);seen[start]=true;std::cout<<"BFS order: ";while(!q.empty()){int v=q.front();q.pop();std::cout<<v<<' ';for(int next:g[v])if(!seen[next]){seen[next]=true;q.push(next);}}std::cout<<'\n';}
