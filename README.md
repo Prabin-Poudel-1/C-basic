@@ -2250,3 +2250,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic 30-graphs/breadth_first_search.cpp -o bui
 ./build/breadth_first_search
 ```
 Enter vertex/edge counts, edge pairs, then a valid start vertex. Vertices are numbered from 0.
+
+### Depth-first search
+[depth_first_search.cpp](30-graphs/depth_first_search.cpp) recursively explores an undirected graph from a start vertex; unreachable vertices are omitted.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 30-graphs/depth_first_search.cpp -o build/depth_first_search
+./build/depth_first_search
+```
+Enter vertex/edge counts, endpoint pairs, and a valid start vertex (vertices are numbered from 0).
