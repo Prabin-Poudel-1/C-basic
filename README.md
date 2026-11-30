@@ -2267,3 +2267,10 @@ Enter vertex/edge counts, endpoint pairs, and a valid start vertex (vertices are
 g++ -std=c++17 -Wall -Wextra -pedantic -pthread 33-multithreading/create_thread.cpp -o build/create_thread
 ./build/create_thread
 ```
+
+### Multiple threads
+[multiple_threads.cpp](33-multithreading/multiple_threads.cpp) starts three worker threads and joins each one before the main thread finishes. Worker output order may vary.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic -pthread 33-multithreading/multiple_threads.cpp -o build/multiple_threads
+./build/multiple_threads
+```
