@@ -2258,3 +2258,12 @@ g++ -std=c++17 -Wall -Wextra -pedantic 30-graphs/depth_first_search.cpp -o build
 ./build/depth_first_search
 ```
 Enter vertex/edge counts, endpoint pairs, and a valid start vertex (vertices are numbered from 0).
+
+## Multithreading
+
+### Create a thread
+[create_thread.cpp](33-multithreading/create_thread.cpp) starts a worker thread, waits for it to finish with `join`, then exits the main thread.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic -pthread 33-multithreading/create_thread.cpp -o build/create_thread
+./build/create_thread
+```
