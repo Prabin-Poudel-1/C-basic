@@ -2282,3 +2282,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic -pthread 33-multithreading/thread_synchro
 ./build/thread_synchronization
 ```
 The expected final counter is 40000.
+
+### Producer-consumer
+[producer_consumer.cpp](33-multithreading/producer_consumer.cpp) demonstrates one producer and one consumer sharing a bounded queue. A mutex and condition variable coordinate access; output ordering can vary.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic -pthread 33-multithreading/producer_consumer.cpp -o build/producer_consumer
+./build/producer_consumer
+```
+The producer sends five values followed by a stop marker.
