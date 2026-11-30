@@ -2274,3 +2274,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic -pthread 33-multithreading/create_thread.
 g++ -std=c++17 -Wall -Wextra -pedantic -pthread 33-multithreading/multiple_threads.cpp -o build/multiple_threads
 ./build/multiple_threads
 ```
+
+### Thread synchronization
+[thread_synchronization.cpp](33-multithreading/thread_synchronization.cpp) uses a mutex and lock guard to protect a shared counter while four threads increment it.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic -pthread 33-multithreading/thread_synchronization.cpp -o build/thread_synchronization
+./build/thread_synchronization
+```
+The expected final counter is 40000.
