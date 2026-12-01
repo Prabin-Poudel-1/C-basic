@@ -2308,3 +2308,10 @@ g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/library_management_system.cpp
 ./build/library_management_system
 ```
 Book data lasts for the current run only.
+
+### Bank management system
+[bank_management_system.cpp](36-projects/bank_management_system.cpp) simulates one in-memory bank account with deposit, withdrawal, and balance options. It rejects nonpositive amounts and prevents overdrafts.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/bank_management_system.cpp -o build/bank_management_system
+./build/bank_management_system
+```
