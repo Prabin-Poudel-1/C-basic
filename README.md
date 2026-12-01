@@ -2300,3 +2300,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/student_management_system.cpp
 ./build/student_management_system
 ```
 Records are kept only while the program runs.
+
+### Library management system
+[library_management_system.cpp](36-projects/library_management_system.cpp) keeps an in-memory list of books and lets you add, view, borrow, and return them by ID.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/library_management_system.cpp -o build/library_management_system
+./build/library_management_system
+```
+Book data lasts for the current run only.
