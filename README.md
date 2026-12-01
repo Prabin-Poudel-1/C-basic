@@ -2290,3 +2290,13 @@ g++ -std=c++17 -Wall -Wextra -pedantic -pthread 33-multithreading/producer_consu
 ./build/producer_consumer
 ```
 The producer sends five values followed by a stop marker.
+
+## Small projects
+
+### Student management system
+[student_management_system.cpp](36-projects/student_management_system.cpp) is a menu-driven in-memory program to add, list, search, and delete student records. IDs are assigned automatically; marks must be from 0 to 100.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/student_management_system.cpp -o build/student_management_system
+./build/student_management_system
+```
+Records are kept only while the program runs.
