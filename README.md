@@ -2315,3 +2315,11 @@ Book data lasts for the current run only.
 g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/bank_management_system.cpp -o build/bank_management_system
 ./build/bank_management_system
 ```
+
+### Employee management system
+[employee_management_system.cpp](36-projects/employee_management_system.cpp) keeps employee names and salaries in memory and provides add, list, search, and delete operations by automatically assigned ID.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/employee_management_system.cpp -o build/employee_management_system
+./build/employee_management_system
+```
+Salary must be zero or greater; records last for the current run only.

@@ -1,0 +1,6 @@
+#include <iomanip>
+#include <iostream>
+#include <string>
+#include <vector>
+struct Employee{int id;std::string name;double salary;};
+int main(){std::vector<Employee>employees;int next=1;while(true){std::cout<<"\n1 Add 2 List 3 Search 4 Delete 0 Exit\nChoice: ";int c;if(!(std::cin>>c)||c==0)break;if(c==1){std::string name;double salary;std::cout<<"Name: ";std::getline(std::cin>>std::ws,name);std::cout<<"Salary: ";if(!(std::cin>>salary))break;if(name.empty()||salary<0){std::cout<<"Invalid name or salary.\n";continue;}employees.push_back({next++,name,salary});std::cout<<"Employee added.\n";}else if(c==2){if(employees.empty())std::cout<<"No employees.\n";for(const auto&e:employees)std::cout<<e.id<<": "<<e.name<<" ($"<<std::fixed<<std::setprecision(2)<<e.salary<<")\n";}else if(c==3||c==4){int id;std::cout<<"Employee ID: ";if(!(std::cin>>id))break;auto it=employees.begin();while(it!=employees.end()&&it->id!=id)++it;if(it==employees.end())std::cout<<"Employee not found.\n";else if(c==3)std::cout<<it->id<<": "<<it->name<<" ($"<<std::fixed<<std::setprecision(2)<<it->salary<<")\n";else{employees.erase(it);std::cout<<"Employee deleted.\n";}}else std::cout<<"Choose a listed option.\n";}std::cout<<"Goodbye.\n";}
