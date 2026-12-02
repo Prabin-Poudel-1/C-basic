@@ -2339,3 +2339,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/inventory_management_system.c
 ./build/inventory_management_system
 ```
 Quantities must be zero or greater; data lasts for the current run only.
+
+### Quiz application
+[quiz_application.cpp](36-projects/quiz_application.cpp) asks three multiple-choice questions and reports the score.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/quiz_application.cpp -o build/quiz_application
+./build/quiz_application
+```
+Enter one answer number (1–3) for each question.
