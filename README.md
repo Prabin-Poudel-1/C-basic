@@ -2331,3 +2331,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/hospital_management_system.cp
 ./build/hospital_management_system
 ```
 Records last for the current run only; this example is for programming practice, not clinical use.
+
+### Inventory management system
+[inventory_management_system.cpp](36-projects/inventory_management_system.cpp) stores item names and quantities in memory and supports adding, listing, and finding items by ID.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/inventory_management_system.cpp -o build/inventory_management_system
+./build/inventory_management_system
+```
+Quantities must be zero or greater; data lasts for the current run only.
