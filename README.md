@@ -2323,3 +2323,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/employee_management_system.cp
 ./build/employee_management_system
 ```
 Salary must be zero or greater; records last for the current run only.
+
+### Hospital management system
+[hospital_management_system.cpp](36-projects/hospital_management_system.cpp) stores patient names and conditions in memory and lets you register, list, and search records by ID.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/hospital_management_system.cpp -o build/hospital_management_system
+./build/hospital_management_system
+```
+Records last for the current run only; this example is for programming practice, not clinical use.
