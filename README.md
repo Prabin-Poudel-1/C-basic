@@ -2355,3 +2355,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/atm_simulator.cpp -o build/at
 ./build/atm_simulator
 ```
 Nonpositive transactions and withdrawals beyond the balance are rejected.
+
+### Contact management system
+[contact_management_system.cpp](36-projects/contact_management_system.cpp) stores contacts in memory and supports adding, listing, and case-insensitive name search.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/contact_management_system.cpp -o build/contact_management_system
+./build/contact_management_system
+```
+Contacts last for the current run only.
