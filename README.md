@@ -2347,3 +2347,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/quiz_application.cpp -o build
 ./build/quiz_application
 ```
 Enter one answer number (1–3) for each question.
+
+### ATM simulator
+[atm_simulator.cpp](36-projects/atm_simulator.cpp) simulates balance checks, deposits, and withdrawals for an in-memory account starting with 1000.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/atm_simulator.cpp -o build/atm_simulator
+./build/atm_simulator
+```
+Nonpositive transactions and withdrawals beyond the balance are rejected.

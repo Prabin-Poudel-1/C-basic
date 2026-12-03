@@ -1,0 +1,3 @@
+#include <iomanip>
+#include <iostream>
+int main(){double balance=1000;while(true){std::cout<<"\n1 Balance 2 Deposit 3 Withdraw 0 Exit\nChoice: ";int c;if(!(std::cin>>c)||c==0)break;if(c==1)std::cout<<"Balance: "<<std::fixed<<std::setprecision(2)<<balance<<'\n';else if(c==2||c==3){double amount;std::cout<<"Amount: ";if(!(std::cin>>amount))break;if(amount<=0)std::cout<<"Amount must be positive.\n";else if(c==2){balance+=amount;std::cout<<"Deposit complete.\n";}else if(amount>balance)std::cout<<"Insufficient funds.\n";else{balance-=amount;std::cout<<"Withdrawal complete.\n";}}else std::cout<<"Choose a listed option.\n";}std::cout<<"Final balance: "<<std::fixed<<std::setprecision(2)<<balance<<'\n';}
