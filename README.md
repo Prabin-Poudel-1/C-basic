@@ -2363,3 +2363,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/contact_management_system.cpp
 ./build/contact_management_system
 ```
 Contacts last for the current run only.
+
+### Tic-tac-toe
+[tic_tac_toe.cpp](36-projects/tic_tac_toe.cpp) is a two-player console game with turn validation, win detection, and draw detection.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/tic_tac_toe.cpp -o build/tic_tac_toe
+./build/tic_tac_toe
+```
+Players take turns choosing an empty square numbered 1 through 9.
