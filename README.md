@@ -2371,3 +2371,13 @@ g++ -std=c++17 -Wall -Wextra -pedantic 36-projects/tic_tac_toe.cpp -o build/tic_
 ./build/tic_tac_toe
 ```
 Players take turns choosing an empty square numbered 1 through 9.
+
+## C++ STL programs
+
+### Vector
+[vector_example.cpp](32-cpp-stl/vector_example.cpp) reads integers into a `std::vector`, then prints its contents and size.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 32-cpp-stl/vector_example.cpp -o build/vector_example
+./build/vector_example
+```
+Enter a count from 0 to 100, followed by that many integers.
