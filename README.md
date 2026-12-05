@@ -2381,3 +2381,11 @@ g++ -std=c++17 -Wall -Wextra -pedantic 32-cpp-stl/vector_example.cpp -o build/ve
 ./build/vector_example
 ```
 Enter a count from 0 to 100, followed by that many integers.
+
+### List
+[list_example.cpp](32-cpp-stl/list_example.cpp) reads integers into a `std::list`, then prints its contents and size.
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic 32-cpp-stl/list_example.cpp -o build/list_example
+./build/list_example
+```
+Enter a count from 0 to 100, followed by that many integers.
